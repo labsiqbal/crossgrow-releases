@@ -2,11 +2,11 @@
 
 Previously Crossgrow. Grow plants, discover varieties, restore Prof. Aruna's research garden and visit friends' shared gardens. This repository hosts Android and Linux x86_64 builds and update metadata. Game source stays private.
 
-Version 1.0.1 is an early online test for the owner and invited friends. Independent security review is pending.
+Version 1.0.2 is an early online test for the owner and invited friends. Independent security review is pending.
 
 [Download Android APK](https://github.com/labsiqbal/crossgrow-releases/releases/latest/download/crossgrow.apk) · [Download Linux x86_64](https://github.com/labsiqbal/crossgrow-releases/releases/latest/download/crossgrow-linux-x86_64.tar.gz)
 
-Version 1.0.1 restores the v0.11.0 interface and landscape panel proportions while keeping v1.0.0 online accounts and current-era progress. Long story and achievement lists scroll inside the restored windows.
+Version 1.0.2 makes quest targets and rewards easier to read. Each level-up explains new features and seeds, even with Extra tips off. The Stall explains available seeds from the start. The restored v0.11.0 interface, online accounts and current-era garden progress remain compatible.
 
 ## Before updating
 
